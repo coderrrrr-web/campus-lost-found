@@ -1,0 +1,22 @@
+{
+  "name": "campus-lost-found",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.6.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "@vitejs/plugin-react": "^4.5.0"
+  }
+}
